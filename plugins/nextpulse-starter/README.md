@@ -14,9 +14,9 @@ Vous utilisez l'IA au coup par coup et vous réexpliquez tout à chaque fois ? C
 - votre constitution (les règles écrites de votre IA : ce que vous voulez, ce que vous refusez, qui décide) ;
 - vos outils connectés avec le moindre accès, et une seule boîte mail ;
 - une première routine ;
-- votre fiche « Ma base », que les Kits NextPulse suivants sont prévus pour relire, pour ne rien vous faire refaire.
+- votre fiche « MA BASE », que les Kits NextPulse suivants sont prévus pour relire, pour ne rien vous faire refaire.
 
-Pour la charte, le guide de conception et la constitution, vous commencez par « l'essentiel » (quelques minutes) et vous complétez plus tard avec une phrase. Chaque étape a sa durée, à titre indicatif : de 2 à 20 minutes, et jusqu'à 45 minutes pour la charte en version « complet ».
+Pour vos instructions générales, la charte, le guide de conception et la constitution, vous commencez par « l'essentiel » (quelques minutes) et vous complétez plus tard avec une phrase. Chaque étape a sa durée, à titre indicatif : de 2 à 20 minutes, et jusqu'à 45 minutes pour la charte en version « complet ».
 
 ## Comment s'en servir
 
@@ -26,13 +26,13 @@ Pour la charte, le guide de conception et la constitution, vous commencez par «
 
 Le Kit est conçu pour claude.ai et l'application Claude (projets, mémoire, connecteurs). Il s'installe aussi dans Claude Code (`/plugin marketplace add PHC-dev-IA/nextpulse-kits`, puis `/plugin install nextpulse-starter@nextpulse-kits`), mais les réglages qu'il vous guide à faire n'y existent pas.
 
-Commandes : `lancer` (démarrer), `continuer` (reprendre), `completer` (compléter la charte, le guide de conception ou la constitution).
+Commandes : `lancer` (démarrer), `continuer` (reprendre), `completer` (compléter vos instructions générales, la charte, le guide de conception ou la constitution).
 
 ### Trois exemples de demandes
 
 - « Lance le Starter. »
 - « Complète ma charte : j'ai déjà mon logo et deux couleurs. »
-- « On continue, voici ma fiche Ma base. »
+- « On continue, voici ma fiche MA BASE. »
 
 ## Ce que le plugin fait, et ne fait pas
 
@@ -52,7 +52,7 @@ Politique de confidentialité de NextPulse : https://www.nextpulse.fr/page/polit
 
 ## Mettre à jour le Kit
 
-Ajouté depuis la marketplace, le Kit se met en principe à jour avec elle. Ajouté par un fichier (marqué « Par vous » dans Claude), il ne se met pas à jour tout seul : **Paramètres > Plug-ins > Actifs > Kit IA Starter (NextPulse) > menu « … »** (libellés non relevés par NextPulse), retirez l'ancien Kit, puis ajoutez le nouveau fichier. Vos documents (dont MA BASE) restent dans votre projet : rien n'est perdu.
+Ajouté depuis la marketplace, le Kit se met en principe à jour avec elle. Ajouté par un fichier (marqué « Par vous » dans Claude), il ne se met pas à jour tout seul : **Paramètres > Plug-ins > Kit IA Starter (NextPulse) > menu « … » > Supprimer**, puis ajoutez le nouveau fichier ; la page du Kit affiche sa version sous « Version ». Vos documents (dont MA BASE) restent dans votre projet : rien n'est perdu.
 
 L'application Claude pour Mac demande macOS 13 ou plus récent. Sur un Mac plus ancien, essayez claude.ai dans un navigateur à jour ; si la page ne s'ouvre pas, utilisez un autre appareil (ordinateur récent, tablette ou téléphone).
 
