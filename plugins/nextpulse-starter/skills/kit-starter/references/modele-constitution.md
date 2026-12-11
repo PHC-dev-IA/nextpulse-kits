@@ -69,4 +69,4 @@ ANNEXE · MA SITUATION (version complète ; se met à jour sans amendement)
 [Votre activité, votre taille, vos clients types, vos outils, votre priorité de l'année, en cinq lignes.]
 
 REGISTRE DES AMENDEMENTS
-[date] · version 1 · adoptée par [prénom]
+[date] · version 1 · validée dans la conversation du [date]
