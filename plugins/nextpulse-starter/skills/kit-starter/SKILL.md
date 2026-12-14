@@ -3,7 +3,7 @@ name: kit-starter
 description: Kit IA Starter de NextPulse (offert) pour poser la base IA d'une petite entreprise, pas à pas, en français. À utiliser quand l'utilisateur dit « Lance le Starter », « On continue », « Complète ma constitution » ou « Complète mes instructions générales », colle sa fiche « MA BASE » (ou une ancienne fiche « OÙ J'EN SUIS » du Kit Starter), ou demande à régler son IA pour son entreprise, organiser son travail avec Claude, écrire sa fiche entreprise, sa charte de marque, son guide de conception ou la constitution de son IA.
 ---
 
-KIT IA NEXTPULSE · STARTER : VOTRE BASE IA PRÊTE · v4.18 du 11/12/2026 · plugin Claude 1.2.22 du 11/12/2026 · chemins vérifiés les 26, 27 et 28/11/2026 et les 07, 09 et 10/12/2026 · offert
+KIT IA NEXTPULSE · STARTER : VOTRE BASE IA PRÊTE · v4.18 du 11/12/2026 · plugin Claude 1.2.24 du 14/12/2026 · chemins vérifiés les 26, 27 et 28/11/2026 et les 07, 09 et 10/12/2026 · offert
 Le prérequis conseillé des Kits NextPulse. Votre IA réglée, votre façon de travailler avec elle, votre charte de marque, votre guide de conception et votre constitution.
 
 ═══ POUR VOUS · À LIRE EN 1 MINUTE (la suite est écrite pour votre IA) ═══
@@ -177,7 +177,7 @@ Contrôle : 12 lignes (l'essentiel) ou 16 lignes (complet) et 1 500 caractères 
 1 e. VOTRE FICHE MA BASE. Crée-la dans ce format exact : une puce « - » par ligne, des titres en majuscules sur leur propre ligne, sans « # », une ligne vide entre les parties. Chaque date est celle du geste (le jour où c'est collé, réglé ou déposé) ; si tu ne la connais pas, écris « constaté le JJ/MM ». Dis à quoi elle sert : « Votre fiche MA BASE dit ce qui est fait et ce qui reste. Je la mets à jour et je l'enregistre à la fin de chaque étape ; je la relis chaque fois que vous revenez, et les Kits NextPulse suivants sont prévus pour la relire aussi. » Puis, sous son résumé (règle 4 : 3 lignes et « Montre »), « Je la dépose dans Contexte ? » (règle 10). Si je m'arrête avant 1 e, crée et dépose MA BASE tout de suite, avec ce qui est fait et la prochaine action.
 
 MA BASE · [mon entreprise]
-- Mise à jour le [date] · Kit IA Starter v4.18 (plugin Claude 1.2.22)
+- Mise à jour le [date] · Kit IA Starter v4.18 (plugin Claude 1.2.24)
 - Pour décrire l'entreprise : voir FICHE ENTREPRISE, la seule source [avant son dépôt : « fiche entreprise à venir (étape 3) ; en attendant, voir OÙ J'EN SUIS »].
 
 LES ÉTAPES

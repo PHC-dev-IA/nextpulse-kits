@@ -24,7 +24,7 @@ Pour vos instructions générales et la constitution, vous commencez par « l'es
 2. Écrivez **Lance le Starter**.
 3. À chaque question, Claude vous fait une proposition : vous validez, vous complétez ou vous la remplacez. Vous faites vous-même quelques gestes simples dans Claude (coller les instructions du projet, régler la mémoire), guidés pas à pas ; Claude dépose vos documents dans le projet avec votre accord quand il le peut ; sinon, il vous dit où les ajouter. Vous pouvez vous arrêter quand vous voulez et reprendre avec **On continue**.
 
-Le Kit est conçu pour claude.ai et l'application Claude (projets, mémoire, connecteurs). Il s'installe aussi dans Claude Code (`/plugin marketplace add PHC-dev-IA/nextpulse-kits`, puis `/plugin install nextpulse-starter@nextpulse-kits`), mais les réglages qu'il vous guide à faire n'y existent pas.
+Le Kit est conçu pour claude.ai et l'application Claude (projets, mémoire, connecteurs). Dans Claude Code, les réglages qu'il vous guide à faire n'existent pas.
 
 Commandes : `lancer` (démarrer), `continuer` (reprendre), `completer` (compléter vos instructions générales ou la constitution).
 
